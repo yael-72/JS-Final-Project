@@ -1,0 +1,91 @@
+
+div{
+    font-size: 8rem;
+    /* position: relative; */
+    
+}
+
+#cardsContainer {
+    display: flex;
+    gap: 6px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 70vw;
+}
+
+body {
+    direction: rtl;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow-x: 0;
+    background-image:url("../images/מצגת1.jpg");
+    background-size: cover;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#coversContainer {
+    position:absolute;
+    z-index:2;
+    display: flex;
+    gap: 17px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width:70vw;
+    top:12%;
+}
+
+.cov{
+    /* background-image: url("../images/93d65a6e-c1e2-4efa-90cc-11e8aae21bf6.jpg"); */
+     border-radius: 10%;
+    /* border: solid red; 
+    size: 12rem; */
+    width: 10rem;
+    height: 10rem;
+    font-size: 7rem;
+    text-align: center;
+    /* color: yellow; */
+    box-shadow: 0 5px 5px rgba(102, 73, 109, 0.8);
+}
+.gameTitle {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* font-size: 1.5em; */
+    /* visibility: hidden; */
+   
+}
+#timer{
+    display: flex;
+    flex-direction: row;
+    font-size: large;
+    color: aliceblue;
+    direction: ltr;
+}
+#score {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* font-size: 15px; */
+    background-color: rgba(144, 49, 234,0.4);
+    box-shadow: 0 5px 5px rgba(102, 73, 109, 0.5);
+    padding: 2% ;
+    /* height: 5vh; */
+    width: 5vw;
+    height: 50vh;
+    margin-top: 7%;
+    margin-right: -7%;
+    border-radius: 7%;
+    text-align: center;
+}
+h6 {
+    font-size: 20px;
+    margin: 0%;
+}
+
+#main{
+    display: flex;
+    flex-direction: row;
+}

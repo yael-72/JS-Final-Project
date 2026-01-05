@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+    <title>gaming</title>
+    <script defer src = "../js/game.js"></script>
+    <link rel = "stylesheet" href = "../css/game.css"/>
+</head>
+<body>
+    
+    <div id = "timer">
+        <h1 id = "min">2</h1><h1 id = "points">:</h1><h1 id = "sec">30</h1><h1> 🕛 </h1>
+    </div>
+    
+    <div id = "main">
+        <div id = "score">
+            <h6> נסיונות מענה: </h6><h6 id = "try">0</h6>
+                <h6> זוגות שנמצאו:</h6><h6 id = "zugot"> 0 </h6>
+            <!-- <h6> מספר כשלונות </h6> -->
+            <h6> סה"כ נקודות: </h6><h6 id = "grade">0</h6>
+        </div>
+        <div>
+            <div id = "cardsContainer" ></div>
+            <div id = "coversContainer"></div>
+        </div>
+    </div>
+    <h2 id = "title"> חפשו זוג... </h2>
+    <audio id = "clickAudio" src = "../images/לחיצה פשוטה.mp3"></audio>
+    <audio id = "timerEnd" src = "../images/סוף טיימר.mp3"></audio>
+    <audio id = "pair" src = "../images/נמצא זוג.mp3"></audio>
+    <audio id = "claps" src = "../images/כפיים נלהבות.WAV"></audio>
+    <audio id = "error" src = "../images/שגיאה.mp3"></audio>
+</body>
+</html>

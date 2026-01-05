@@ -1,0 +1,1 @@
+setTimeout(() => location.href = "./home.html", 1500)

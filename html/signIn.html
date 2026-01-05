@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> הרשמה למערכת </title>
+    <script defer src="../js/signIn.js"></script>
+    <link rel="stylesheet" href="../css/signIn.css">
+</head>
+<body>
+    <form method="get">
+        <h1>הרשמה</h1>
+        <a href="./enterance.html"> כניסה כמשתמש קיים </a>
+        <br>
+        <label for="userName"> שם משתמש </label>
+        <input id="userName" placeholder="ישראל ישראלי" type="text" required/>
+        <label for="userId" maxlength="9"> ת. ז. <div class=""></div></label>
+        <input id="userId" placeholder="123456789" type="text" required/>
+        <label for="userCode"> סיסמא </label>
+        <input type="password" id="userCode" required/>
+        <label for="checkCode"> אימות סיסמא </label>
+        <input type="password" id="checkCode" required/>
+        <label type="email" for="email"> דוא"ל </label>
+        <input id="email"/>
+        <label for="phone"> טלפון </label>
+        <input id="phone" placeholder="0555555555" />
+        <label for="msg"> מאשר קבלת הודעות </label>
+        <input id="msg" type="checkbox"/>
+        <input id="submit"type="submit" value="רישום"/>
+    </form>
+</body>
+</html>

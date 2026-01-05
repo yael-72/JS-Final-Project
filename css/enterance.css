@@ -1,0 +1,39 @@
+body{
+    margin-top:3%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-right: 35%;
+    direction: rtl;
+}
+form{
+    margin-top: 5%;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+input{
+    margin: 3%;
+    border: solid pink ;
+    border-radius: 2%;
+    width: 50vw;
+    height: 5vh;
+    font-size: larger;
+    max-width: 500px;
+}
+label{
+    margin:0% 3%;
+    font-size: larger;
+}
+#submit{
+    background-color: pink;
+    border: solid ;
+    font-weight: bolder;
+}
+a{
+    font-size: larger;
+    margin-right: 20% ;
+}
+h1{
+    font-size: 300%;
+    margin-right: 10% ;
+}
